@@ -90,5 +90,5 @@ The paw print in the app icon (`www/smam-icon.svg`) is the
 ## License
 
 This app is licensed under the
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+[MIT + No Capture License (MITNC-1.1)](LICENSE).
 The Ionicons paw graphic in `www/smam-icon.svg` remains under its original MIT license. Third-party data retain their original terms.
