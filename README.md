@@ -86,3 +86,9 @@ The paw print in the app icon (`www/smam-icon.svg`) is the
 * `R/guide.R`: Guide tab text and references.
 * `R/theme.R`: colours, fonts and the matching ggplot theme.
 * `tests/`: R tests (`testthat`) and browser tests (`e2e`).
+
+## License
+
+This app is licensed under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+The Ionicons paw graphic in `www/smam-icon.svg` remains under its original MIT license. Third-party data retain their original terms.
